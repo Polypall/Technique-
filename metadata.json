@@ -1,0 +1,9 @@
+{
+  "name": "Technique",
+  "description": "A social platform for inventors, startups, and investors to connect, share projects, and find AI-matched partners.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
